@@ -1,0 +1,9 @@
+Kondisi Data Mentah Bangkok_airbnb.xlsx 
+Setelah diperiksa isi file Bangkok_airbnb.xlsx yang kamu unggah 
+(berisi 31.290 baris data), hal yang harus dibersihkan:
+
+1.Kolom Kosong/Hampir Kosong: Kolom neighbourhood_group (31.095 kosong) dan license (31.289 kosong) serta informasi sensitif/tidak berguna (host_profile_id, host_name).
+
+2.Missing Values di Kolom Kritis: Terdapat 2.296 baris tanpa harga (price) dan beberapa baris tanpa lokasi (latitude/longitude).
+
+3.Format Koordinat: Nilai latitude dan longitude terbaca sebagai angka besar tanpa titik desimal (misal 1375983 yang seharusnya 13.75983).
